@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="StreamLink — Paste an IMDb link and stream movies or TV shows instantly." />
+  <title>StreamLink — Instant Streaming</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@700;800;900&display=swap" rel="stylesheet" />
+
+
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Animated background orbs -->
+  <div class="bg-orbs" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <!-- Grain overlay -->
+  <div class="grain" aria-hidden="true"></div>
+
+  <main class="wrap">
+
+    <!-- Brand -->
+    <header class="brand" id="brand">
+      <div class="brand-mark">
+        <i data-lucide="play" class="brand-icon"></i>
+      </div>
+      <div class="brand-info">
+        <h1 class="brand-text">Stream<em>Link</em></h1>
+        <p class="brand-sub">Paste an IMDb link · Stream instantly</p>
+      </div>
+    </header>
+
+    <!-- Card -->
+    <section class="card" id="card">
+      <!-- Search input -->
+      <div class="field" id="field">
+        <span class="field-icon">
+          <i data-lucide="link-2"></i>
+        </span>
+        <input
+          type="text"
+          id="url-input"
+          placeholder="https://www.imdb.com/title/tt1234567/"
+          autocomplete="off"
+          spellcheck="false"
+          aria-label="IMDb URL"
+        />
+        <span class="field-status" id="field-status">
+          <i data-lucide="check-circle-2"></i>
+        </span>
+      </div>
+
+      <!-- Action area -->
+      <div class="action-area" id="action-area">
+        <div class="divider"><span>Open as</span></div>
+
+        <div class="buttons" id="btns">
+          <a id="btn-tv" class="btn btn-tv" href="#" target="_blank" rel="noopener">
+            <span class="btn-icon-wrap">
+              <i data-lucide="tv"></i>
+            </span>
+            <span class="btn-lbl">TV Show</span>
+          </a>
+          <a id="btn-movie" class="btn btn-movie" href="#" target="_blank" rel="noopener">
+            <span class="btn-icon-wrap">
+              <i data-lucide="clapperboard"></i>
+            </span>
+            <span class="btn-lbl">Movie</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <i data-lucide="zap" class="footer-icon"></i>
+      <span>StreamLink · Paste. Watch.</span>
+    </footer>
+
+  </main>
+
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
